@@ -1,69 +1,92 @@
-import Image from "next/image";
+import { PhotoBlock } from "@/components/PhotoBlock";
+import { Section } from "@/components/Section";
 
-export default function Home() {
+export default function HomePage() {
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert h-5 w-[100px]"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the{" "}
-            <code className="rounded bg-black/[.06] px-1.5 py-0.5 font-mono text-[0.9em] dark:bg-white/[.08]">
-              page.tsx
-            </code>{" "}
-            file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
+    <>
+      <Section className="lg:flex lg:items-center">
+        <div className="grid items-center gap-12 lg:grid-cols-[minmax(0,800px)_minmax(0,790px)] lg:gap-[90px]">
+          <div>
+            <h1 className="max-w-[800px] text-[42px] font-semibold leading-[1.35] text-ink sm:text-[56px] lg:text-[72px]">
+              Wealth. Perspective. Continuity.
+            </h1>
+            <p className="mt-8 max-w-[760px] text-[22px] leading-[1.35] text-muted lg:mt-10 lg:text-[32px]">
+              Independent wealth management for internationally minded private
+              clients, entrepreneurs and families.
+            </p>
+            <p className="mt-8 max-w-[760px] text-[20px] font-medium text-pine lg:mt-10 lg:text-[24px]">
+              Zurich-based. Independently owned. FINMA-authorised.
+            </p>
+            <p className="mt-5 max-w-[760px] text-[22px] font-medium text-ink lg:text-[28px]">
+              One trusted relationship. A broader view of wealth.
+            </p>
+          </div>
+          <PhotoBlock
+            className="min-h-[420px] w-full lg:h-[820px]"
+            caption="Zurich / discreet contemporary wealth context"
+          />
+        </div>
+      </Section>
+
+      <Section className="lg:flex lg:items-center">
+        <div className="grid items-start gap-12 lg:grid-cols-[minmax(0,900px)_minmax(0,620px)] lg:gap-[160px]">
+          <div>
+            <h2 className="max-w-[900px] text-[32px] font-semibold uppercase leading-normal text-ink lg:text-[48px]">
+              Independence changes the perspective
+            </h2>
+            <p className="mt-6 text-[22px] font-medium text-pine lg:mt-8 lg:text-[28px]">
+              Wealth management without institutional constraints.
+            </p>
+            <p className="mt-8 max-w-[900px] text-[18px] leading-normal text-ink lg:mt-10 lg:text-[23px]">
+              Significant wealth requires more than investment selection. It
+              requires judgement, perspective and the ability to see the wider
+              picture.
+            </p>
+            <p className="mt-8 max-w-[900px] text-[18px] leading-normal text-ink lg:mt-10 lg:text-[23px]">
+              VN Manage AG works with a select number of private clients,
+              entrepreneurs and families who value independence, discretion and
+              direct access to senior expertise.
+            </p>
+            <p className="mt-8 max-w-[900px] text-[18px] leading-normal text-ink lg:mt-10 lg:text-[23px]">
+              We do not seek to replace the institutions our clients work with.
+              We provide an independent perspective alongside them.
+            </p>
+          </div>
+          <PhotoBlock
+            tone="alt"
+            rounded={false}
+            className="min-h-[420px] w-full lg:h-[760px]"
+            caption="Zurich / office / discreet Swiss context"
+            captionClassName="text-[20px] font-normal leading-normal"
+          />
+        </div>
+      </Section>
+
+      <Section className="lg:flex lg:items-center">
+        <div className="max-w-[1500px]">
+          <p className="text-[18px] font-semibold uppercase tracking-[0.06em] text-pine">
+            Our approach
+          </p>
+          <h2 className="mt-4 text-[36px] font-semibold leading-normal text-ink lg:mt-6 lg:text-[58px]">
+            Understand. Advise. Execute.
+          </h2>
+          <p className="mt-8 text-[20px] leading-normal text-ink lg:mt-10 lg:text-[27px]">
+            Every relationship begins with understanding what matters to the
+            client—not with a predefined product.
+          </p>
+          <p className="mt-8 text-[20px] leading-normal text-ink lg:mt-10 lg:text-[27px]">
+            We consider objectives, liquidity, risk, time horizon, existing
+            structures and the wider context of the family&apos;s wealth.
+          </p>
+          <p className="mt-8 text-[20px] leading-normal text-ink lg:mt-10 lg:text-[27px]">
+            From there, we build an investment approach designed around the
+            client rather than around an institution&apos;s product range.
+          </p>
+          <p className="mt-12 text-[26px] font-semibold leading-normal text-ink lg:mt-16 lg:text-[38px]">
+            Clarity before complexity. Discipline before action.
           </p>
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert h-[14px] w-4"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={14}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
-      </main>
-    </div>
+      </Section>
+    </>
   );
 }
