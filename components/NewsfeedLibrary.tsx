@@ -34,14 +34,10 @@ export function NewsfeedLibrary() {
 
   return (
     <div>
-      <h1 className="text-[42px] font-semibold leading-normal text-ink lg:text-[64px]">
-        Newsfeed
-      </h1>
-      <p className="mt-4 text-[20px] leading-normal text-muted lg:text-[25px]">
-        [Text needed]
-      </p>
+      <h1 className="t-display">Newsfeed</h1>
+      <p className="t-lead mt-4">[Text needed]</p>
 
-      <div className="mt-8 flex flex-wrap gap-2.5" role="tablist" aria-label="Newsfeed filters">
+      <div className="mt-8 flex flex-wrap gap-2" role="tablist" aria-label="Newsfeed filters">
         {FILTERS.map((item) => {
           const selected = item === filter;
           return (
@@ -51,7 +47,7 @@ export function NewsfeedLibrary() {
               role="tab"
               aria-selected={selected}
               onClick={() => setFilter(item)}
-              className={`h-[46px] rounded-full border px-5 text-[16px] font-medium transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-pine ${
+              className={`h-10 rounded-full border px-4 text-[14px] font-medium transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-pine ${
                 selected
                   ? "border-pine bg-pine text-white"
                   : "border-line bg-canvas text-ink hover:border-pine"
@@ -66,20 +62,22 @@ export function NewsfeedLibrary() {
         [Newsfeed materials needed]
       </p>
 
-      <div className="mt-8 grid gap-5 sm:grid-cols-2 xl:grid-cols-4">
+      <div className="mt-8 grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
         {cards.map((card, index) => (
           <article
             key={`${card.type}-${index}`}
             className="overflow-hidden border border-line bg-canvas"
           >
-            <div className="flex h-[152px] items-start bg-mist px-6 py-6">
-              <p className="text-[15px] font-medium text-muted">IMAGE</p>
+            <div className="flex h-[140px] items-start bg-mist px-5 py-5">
+              <p className="text-[13px] font-medium tracking-[0.06em] text-muted">
+                IMAGE
+              </p>
             </div>
-            <div className="px-6 py-6">
-              <p className="text-[14px] font-semibold tracking-[0.04em] text-pine">
+            <div className="px-5 py-5">
+              <p className="text-[12px] font-semibold tracking-[0.06em] text-pine">
                 {card.type}
               </p>
-              <h2 className="mt-3 text-[24px] font-medium leading-normal text-ink">
+              <h2 className="mt-2 text-[17px] font-medium leading-snug text-ink">
                 {card.title}
               </h2>
             </div>

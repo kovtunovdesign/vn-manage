@@ -55,39 +55,35 @@ export default function RegulatoryPage() {
   return (
     <>
       <Section>
-        <h1 className="text-[36px] font-semibold leading-normal text-ink lg:text-[62px]">
-          Regulatory &amp; Legal Information
-        </h1>
-        <p className="mt-5 text-[24px] font-medium text-pine lg:text-[30px]">
-          Swiss regulated. Independently positioned.
-        </p>
-        <p className="mt-8 max-w-[1500px] text-[20px] leading-normal text-ink lg:text-[25px]">
-          VN Manage AG is a Swiss financial institution authorised by the Swiss
-          Financial Market Supervisory Authority (FINMA) as a portfolio manager
-          (Vermögensverwalter) under the Swiss Financial Institutions Act
-          (FinIA).
-        </p>
-        <p className="mt-8 text-[18px] font-medium text-muted lg:text-[21px]">
-          FINMA authorisation: 24 June 2026
-        </p>
-        <p className="mt-6 max-w-[1500px] text-[18px] leading-normal text-ink lg:text-[23px]">
-          VN Manage AG is subject to ongoing supervision by AOOS –
-          Schweizerische Aktiengesellschaft für Aufsicht, a supervisory
-          organisation authorised and supervised by FINMA.
-        </p>
-        <div className="mt-12 grid gap-5 md:grid-cols-3">
+        <div className="copy">
+          <h1 className="t-display">Regulatory &amp; Legal Information</h1>
+          <p className="t-accent">Swiss regulated. Independently positioned.</p>
+          <p className="t-body">
+            VN Manage AG is a Swiss financial institution authorised by the Swiss
+            Financial Market Supervisory Authority (FINMA) as a portfolio manager
+            (Vermögensverwalter) under the Swiss Financial Institutions Act
+            (FinIA).
+          </p>
+          <p className="t-body text-muted">FINMA authorisation: 24 June 2026</p>
+          <p className="t-body">
+            VN Manage AG is subject to ongoing supervision by AOOS –
+            Schweizerische Aktiengesellschaft für Aufsicht, a supervisory
+            organisation authorised and supervised by FINMA.
+          </p>
+        </div>
+        <div className="mt-10 grid gap-4 md:grid-cols-3">
           {AUTHORITIES.map((item) => (
             <article
               key={item.name}
-              className="min-h-[180px] rounded-[4px] border border-line bg-mist px-7 py-7 lg:min-h-[210px]"
+              className="rounded-[4px] border border-line bg-mist px-6 py-6"
             >
-              <h2 className="text-[25px] font-semibold text-pine">{item.name}</h2>
-              <p className="mt-3 text-[18px] font-medium text-ink">{item.role}</p>
+              <h2 className="text-[18px] font-semibold text-pine">{item.name}</h2>
+              <p className="mt-2 text-[15px] font-medium text-ink">{item.role}</p>
               <a
                 href={item.href}
                 target="_blank"
                 rel="noreferrer"
-                className="mt-6 inline-block break-all text-[15px] text-muted hover:text-ink hover:underline"
+                className="mt-4 inline-block break-all text-[13px] leading-relaxed text-muted hover:text-ink hover:underline"
               >
                 {item.urlLabel}
               </a>
@@ -97,28 +93,26 @@ export default function RegulatoryPage() {
       </Section>
 
       <Section>
-        <h2 className="text-[36px] font-semibold leading-normal text-ink lg:text-[58px]">
-          Client information
-        </h2>
-        <p className="mt-6 max-w-[1500px] text-[20px] leading-normal text-muted lg:text-[25px]">
-          VN Manage AG provides clients with the information required under
-          applicable Swiss financial-market legislation before entering into a
-          contractual relationship.
-        </p>
-        <div className="mt-12 grid gap-5 md:grid-cols-3">
+        <div className="copy">
+          <h2 className="t-title">Client information</h2>
+          <p className="t-lead">
+            VN Manage AG provides clients with the information required under
+            applicable Swiss financial-market legislation before entering into a
+            contractual relationship.
+          </p>
+        </div>
+        <div className="mt-10 grid gap-4 md:grid-cols-3">
           {CLIENT_CARDS.map((card) => (
             <article
               key={card.title}
-              className="rounded-[4px] border border-line bg-mist px-8 py-9 lg:min-h-[430px]"
+              className="rounded-[4px] border border-line bg-mist px-6 py-6"
             >
-              <h3 className="text-[24px] font-semibold text-pine lg:text-[27px]">
-                {card.title}
-              </h3>
-              <p className="mt-6 text-[18px] leading-normal text-ink">{card.body}</p>
+              <h3 className="text-[17px] font-semibold text-pine">{card.title}</h3>
+              <p className="mt-3 text-[15px] leading-relaxed text-ink">{card.body}</p>
             </article>
           ))}
         </div>
-        <p className="mt-10 max-w-[1500px] text-[18px] font-medium text-muted">
+        <p className="t-body mt-8 text-muted">
           VN Manage AG applies the applicable Swiss regulatory requirements
           concerning client onboarding, suitability and/or appropriateness,
           information, documentation and transparency.
@@ -126,27 +120,25 @@ export default function RegulatoryPage() {
       </Section>
 
       <Section>
-        <h2 className="text-[36px] font-semibold leading-normal text-ink lg:text-[58px]">
-          External specialists
-        </h2>
-        <p className="mt-8 max-w-[1500px] text-[20px] leading-normal text-ink lg:text-[24px]">
-          VN Manage AG may, where appropriate, coordinate access to independent
-          external specialists in areas such as real estate, financing,
-          taxation, legal matters, international mobility, education or other
-          areas relevant to private wealth.
-        </p>
-        <p className="mt-6 max-w-[1500px] text-[18px] leading-normal text-muted lg:text-[23px]">
-          Such specialists act independently and remain responsible for their
-          own professional advice, services and contractual relationships. VN
-          Manage AG does not provide legal, tax, immigration or other specialist
-          advice unless expressly agreed and legally permitted.
-        </p>
-        <div className="mt-12 grid gap-5 lg:grid-cols-2">
-          <article className="rounded-[4px] border border-line bg-mist px-8 py-8 lg:min-h-[320px]">
-            <h3 className="text-[24px] font-semibold text-pine lg:text-[27px]">
-              Ombudsman
-            </h3>
-            <p className="mt-5 text-[18px] leading-normal text-ink">
+        <div className="copy">
+          <h2 className="t-title">External specialists</h2>
+          <p className="t-body">
+            VN Manage AG may, where appropriate, coordinate access to independent
+            external specialists in areas such as real estate, financing,
+            taxation, legal matters, international mobility, education or other
+            areas relevant to private wealth.
+          </p>
+          <p className="t-body text-muted">
+            Such specialists act independently and remain responsible for their
+            own professional advice, services and contractual relationships. VN
+            Manage AG does not provide legal, tax, immigration or other specialist
+            advice unless expressly agreed and legally permitted.
+          </p>
+        </div>
+        <div className="mt-10 grid gap-4 lg:grid-cols-2">
+          <article className="rounded-[4px] border border-line bg-mist px-6 py-6">
+            <h3 className="text-[17px] font-semibold text-pine">Ombudsman</h3>
+            <p className="mt-3 text-[15px] leading-relaxed text-ink">
               VN Manage AG is affiliated with the applicable recognised
               ombudsman body: OSFIN – Organisation de Surveillance Financière.
               The ombudsman procedure provides a mechanism for the mediation of
@@ -157,16 +149,16 @@ export default function RegulatoryPage() {
               href="https://osfin.ch/en/"
               target="_blank"
               rel="noreferrer"
-              className="mt-8 inline-block text-[17px] font-medium text-muted hover:text-ink hover:underline"
+              className="mt-5 inline-block text-[14px] font-medium text-muted hover:text-ink hover:underline"
             >
               osfin.ch/en/
             </a>
           </article>
-          <article className="rounded-[4px] border border-line bg-mist px-8 py-8 lg:min-h-[320px]">
-            <h3 className="text-[24px] font-semibold text-pine lg:text-[27px]">
+          <article className="rounded-[4px] border border-line bg-mist px-6 py-6">
+            <h3 className="text-[17px] font-semibold text-pine">
               Regulatory and legal information
             </h3>
-            <ul className="mt-5 space-y-0 text-[18px] leading-normal text-ink">
+            <ul className="mt-3 space-y-1 text-[15px] leading-relaxed text-ink">
               {DOCUMENT_LINKS.map((item) => (
                 <li key={item}>
                   {item === "Privacy Policy" ? (

@@ -3,7 +3,6 @@ type PhotoBlockProps = {
   className?: string;
   rounded?: boolean;
   tone?: "photo" | "alt";
-  captionClassName?: string;
 };
 
 export function PhotoBlock({
@@ -11,18 +10,15 @@ export function PhotoBlock({
   className = "",
   rounded = true,
   tone = "photo",
-  captionClassName = "text-[20px] font-medium leading-[1.32] lg:text-[24px]",
 }: PhotoBlockProps) {
   return (
     <div
-      className={`relative overflow-hidden ${tone === "photo" ? "bg-photo" : "bg-photo-alt"} ${rounded ? "rounded-[14px]" : ""} ${className}`}
+      className={`relative min-h-[320px] overflow-hidden md:min-h-[420px] lg:min-h-[520px] ${tone === "photo" ? "bg-photo" : "bg-photo-alt"} ${rounded ? "rounded-[12px]" : ""} ${className}`}
     >
-      <p className="absolute left-9 top-9 text-[17px] font-semibold tracking-[0.04em] text-muted lg:text-[18px]">
+      <p className="absolute left-6 top-6 text-[13px] font-semibold tracking-[0.08em] text-muted">
         PHOTO
       </p>
-      <p
-        className={`absolute bottom-10 left-9 right-9 whitespace-pre-line text-ink ${captionClassName}`}
-      >
+      <p className="absolute bottom-6 left-6 right-6 whitespace-pre-line text-[15px] font-medium leading-snug text-ink md:text-[16px]">
         {caption}
       </p>
     </div>

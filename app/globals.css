@@ -28,3 +28,92 @@ body {
   background: #294d40;
   color: #fcfdfd;
 }
+
+@layer components {
+  .page-wrap {
+    margin-inline: auto;
+    width: 100%;
+    max-width: 1280px;
+    padding-inline: 24px;
+  }
+
+  @media (min-width: 768px) {
+    .page-wrap {
+      padding-inline: 48px;
+    }
+  }
+
+  @media (min-width: 1280px) {
+    .page-wrap {
+      padding-inline: 64px;
+    }
+  }
+
+  .t-display {
+    font-size: clamp(2.25rem, 3.4vw, 3.5rem);
+    font-weight: 600;
+    line-height: 1.12;
+    letter-spacing: -0.025em;
+    color: #121314;
+  }
+
+  .t-title {
+    font-size: clamp(1.75rem, 2.4vw, 2.5rem);
+    font-weight: 600;
+    line-height: 1.18;
+    letter-spacing: -0.02em;
+    color: #121314;
+  }
+
+  .t-kicker {
+    font-size: 0.8125rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #294d40;
+  }
+
+  .t-lead {
+    font-size: clamp(1.125rem, 1.15vw, 1.25rem);
+    line-height: 1.5;
+    color: #575e66;
+    max-width: 38rem;
+  }
+
+  .t-body {
+    font-size: 1.125rem;
+    line-height: 1.65;
+    color: #121314;
+    max-width: 40rem;
+  }
+
+  .t-accent {
+    font-size: clamp(1.125rem, 1.25vw, 1.25rem);
+    font-weight: 500;
+    line-height: 1.45;
+    color: #294d40;
+    max-width: 40rem;
+  }
+
+  .t-close {
+    font-size: clamp(1.25rem, 1.6vw, 1.5rem);
+    font-weight: 600;
+    line-height: 1.35;
+    letter-spacing: -0.015em;
+    color: #121314;
+    max-width: 36rem;
+  }
+
+  .copy > * + * {
+    margin-top: 1.25rem;
+  }
+
+  .copy > .t-lead {
+    margin-top: 1.5rem;
+  }
+
+  .copy > .t-accent,
+  .copy > .t-close {
+    margin-top: 2rem;
+  }
+}

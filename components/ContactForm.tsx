@@ -11,10 +11,10 @@ const INTERESTS = [
 ] as const;
 
 const fieldClass =
-  "h-[92px] w-full rounded-[10px] bg-mist px-6 pt-4 text-left focus-within:outline-2 focus-within:outline-offset-2 focus-within:outline-pine";
-const labelClass = "block text-[14px] font-medium tracking-[0.04em] text-muted";
+  "h-[76px] w-full rounded-[10px] bg-mist px-5 pt-3.5 text-left focus-within:outline-2 focus-within:outline-offset-2 focus-within:outline-pine";
+const labelClass = "block text-[11px] font-medium tracking-[0.08em] text-muted";
 const inputClass =
-  "mt-1 w-full bg-transparent text-[20px] leading-[1.32] text-ink placeholder:text-ink/80 focus:outline-none";
+  "mt-1 w-full bg-transparent text-[16px] leading-snug text-ink placeholder:text-ink/70 focus:outline-none";
 
 export function ContactForm() {
   const [submitted, setSubmitted] = useState(false);
@@ -26,32 +26,26 @@ export function ContactForm() {
 
   if (submitted) {
     return (
-      <div className="max-w-[1100px]">
-        <h2 className="text-[36px] font-semibold leading-[1.32] text-ink lg:text-[60px]">
-          Contact form
-        </h2>
-        <p className="mt-8 text-[22px] leading-[1.32] text-muted lg:text-[27px]">
+      <div className="copy">
+        <h2 className="t-title">Contact form</h2>
+        <p className="t-lead">
           Share a few details and VN Manage AG will contact you to arrange a
           consultation.
         </p>
-        <p className="mt-12 text-[24px] font-medium text-pine">
-          Thank you. VN Manage AG will be in touch.
-        </p>
+        <p className="t-accent">Thank you. VN Manage AG will be in touch.</p>
       </div>
     );
   }
 
   return (
-    <form onSubmit={handleSubmit} className="w-full">
-      <h2 className="text-[36px] font-semibold leading-[1.32] text-ink lg:text-[60px]">
-        Contact form
-      </h2>
-      <p className="mt-6 max-w-[1450px] text-[20px] leading-[1.32] text-muted lg:mt-8 lg:text-[27px]">
+    <form onSubmit={handleSubmit} className="w-full max-w-[920px]">
+      <h2 className="t-title">Contact form</h2>
+      <p className="t-lead mt-4">
         Share a few details and VN Manage AG will contact you to arrange a
         consultation.
       </p>
 
-      <div className="mt-10 grid gap-5 lg:mt-14 lg:grid-cols-2">
+      <div className="mt-8 grid gap-4 md:grid-cols-2">
         <label className={fieldClass}>
           <span className={labelClass}>NAME</span>
           <input
@@ -74,7 +68,7 @@ export function ContactForm() {
         </label>
       </div>
 
-      <label className={`${fieldClass} mt-5 block`}>
+      <label className={`${fieldClass} mt-4 block`}>
         <span className={labelClass}>AREA OF INTEREST</span>
         <select
           required
@@ -93,7 +87,7 @@ export function ContactForm() {
         </select>
       </label>
 
-      <label className="mt-5 block min-h-[130px] rounded-[10px] bg-mist px-6 pt-4 focus-within:outline-2 focus-within:outline-offset-2 focus-within:outline-pine">
+      <label className="mt-4 block min-h-[112px] rounded-[10px] bg-mist px-5 pt-3.5 focus-within:outline-2 focus-within:outline-offset-2 focus-within:outline-pine">
         <span className={labelClass}>MESSAGE</span>
         <textarea
           name="message"
@@ -103,13 +97,13 @@ export function ContactForm() {
         />
       </label>
 
-      <div className="mt-8 flex flex-col gap-6 lg:flex-row lg:items-start lg:justify-between">
-        <label className="flex max-w-[1100px] items-start gap-4 text-[17px] leading-[1.32] text-muted">
+      <div className="mt-6 flex flex-col gap-5 md:flex-row md:items-center md:justify-between">
+        <label className="flex max-w-[40rem] items-start gap-3 text-[14px] leading-relaxed text-muted">
           <input
             required
             type="checkbox"
             name="privacy"
-            className="mt-0.5 size-6 shrink-0 border-2 border-ink accent-pine focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-pine"
+            className="mt-0.5 size-5 shrink-0 border-2 border-ink accent-pine focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-pine"
           />
           <span>
             I agree to the processing of my information in accordance with the{" "}
@@ -121,7 +115,7 @@ export function ContactForm() {
         </label>
         <button
           type="submit"
-          className="inline-flex h-[62px] min-w-[138px] items-center justify-center rounded-[8px] bg-pine px-6 text-[17px] font-medium text-white transition-colors hover:bg-[#1f3b31] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-pine"
+          className="inline-flex h-12 items-center justify-center rounded-[8px] bg-pine px-5 text-[15px] font-medium text-white transition-colors hover:bg-[#1f3b31] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-pine"
         >
           Send form
         </button>

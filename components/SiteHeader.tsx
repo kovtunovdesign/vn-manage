@@ -47,18 +47,18 @@ export function SiteHeader() {
   }, [mobileOpen]);
 
   return (
-    <header className="sticky top-0 z-50 border-b-2 border-line bg-canvas">
-      <div className="flex h-[88px] items-center justify-between px-[24px] sm:px-[40px] lg:h-[110px] lg:justify-start lg:gap-[70px] lg:px-[120px]">
+    <header className="sticky top-0 z-50 border-b border-line bg-canvas/95 backdrop-blur-sm">
+      <div className="page-wrap flex h-[4.5rem] items-center justify-between">
         <Link
           href="/"
-          className="shrink-0 text-[22px] font-semibold leading-[1.3] tracking-[0.01em] text-ink lg:text-[27px]"
+          className="shrink-0 text-[18px] font-semibold tracking-[0.02em] text-ink md:text-[20px]"
         >
           VN MANAGE AG
         </Link>
 
         <nav
           aria-label="Primary"
-          className="hidden items-center gap-[34px] text-[13px] font-bold tracking-[0.04em] text-muted lg:flex"
+          className="hidden items-center gap-7 text-[12px] font-bold tracking-[0.08em] text-muted xl:gap-8 lg:flex"
         >
           <NavLink href="/about" label="ABOUT" active={isActivePath(pathname, "/about")} />
           <div
@@ -79,14 +79,14 @@ export function SiteHeader() {
             <div
               id={menuId}
               hidden={!servicesOpen}
-              className="absolute left-0 top-full z-50 pt-3"
+              className="absolute right-0 top-full z-50 pt-3"
             >
               <ul className="min-w-[280px] border border-line bg-canvas py-2 shadow-[0_12px_32px_rgba(18,19,20,0.08)]">
                 {SERVICE_LINKS.map((item) => (
                   <li key={item.href}>
                     <Link
                       href={item.href}
-                      className={`block px-4 py-3 text-[13px] font-semibold tracking-normal transition-colors hover:bg-mist hover:text-pine focus-visible:bg-mist focus-visible:text-pine focus-visible:outline-none ${
+                      className={`block px-4 py-2.5 text-[13px] font-semibold tracking-normal transition-colors hover:bg-mist hover:text-pine focus-visible:bg-mist focus-visible:text-pine focus-visible:outline-none ${
                         isActivePath(pathname, item.href) ? "text-pine" : "text-ink"
                       }`}
                     >
@@ -127,13 +127,13 @@ export function SiteHeader() {
         <nav
           id="mobile-nav"
           aria-label="Mobile"
-          className="border-t border-line bg-canvas px-[24px] py-6 lg:hidden"
+          className="border-t border-line bg-canvas px-6 py-5 lg:hidden"
         >
-          <ul className="flex flex-col gap-1 text-[15px] font-bold tracking-[0.04em] text-muted">
+          <ul className="flex flex-col gap-1 text-[14px] font-bold tracking-[0.06em] text-muted">
             <li>
               <Link
                 href="/about"
-                className={`block py-3 ${isActivePath(pathname, "/about") ? "text-ink" : ""}`}
+                className={`block py-2.5 ${isActivePath(pathname, "/about") ? "text-ink" : ""}`}
               >
                 ABOUT
               </Link>
@@ -159,7 +159,7 @@ export function SiteHeader() {
               <li key={item.href}>
                 <Link
                   href={item.href}
-                  className={`block py-3 ${isActivePath(pathname, item.href) ? "text-ink" : ""}`}
+                  className={`block py-2.5 ${isActivePath(pathname, item.href) ? "text-ink" : ""}`}
                 >
                   {item.label}
                 </Link>
