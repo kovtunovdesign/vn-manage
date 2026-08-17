@@ -17,9 +17,6 @@ export default function HomePage() {
             <p className="t-accent">
               Zurich-based. Independently owned. FINMA-authorised.
             </p>
-            <p className="t-close">
-              One trusted relationship. A broader view of wealth.
-            </p>
           </div>
           <PhotoBlock caption="Zurich / discreet contemporary wealth context" />
         </div>
